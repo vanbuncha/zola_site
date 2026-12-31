@@ -4,19 +4,17 @@ render = true
 template = "about.html"
 +++
 
-{{ img(path="@/about/me.jpg", class="bordered", alt="It's me!", caption="It's ya boi!") }}
+{{<papaya.img path="@/about/portrait.jpg" class="bordered" alt="Van Nguyen taking a photo" caption="It's ya boi!" />}}
 
 &nbsp;
 
-## Hello folks!
+## Heya!
 
-It's me Van Nguyen aka vanbuncha.
+It's me vanbuncha.
 
-Eternal bachelor student <a href="https://www.instagram.com/fis_vse/?hl=en">@fis_vse</a>.
+eternal bachelor student <a href="https://www.instagram.com/fis_vse/?hl=en">@fis_vse</a>.
 
-Master student in Data Science at <a href="https://www.instagram.com/universiteitleiden/?hl=en">@universiteitleiden</a>.
+master graduate in data science at <a href="https://www.instagram.com/universiteitleiden/?hl=en">@universiteitleiden</a>.
 
 
 My <a href=/about/cv.pdf>Curriculum Vitae </a> v2026.
-
-

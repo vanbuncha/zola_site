@@ -13,51 +13,21 @@
         <updated>2025-01-29T00:00:00+00:00</updated>
         
         <author>
-          <name>
-            
-              Unknown
-            
-          </name>
+          <name>Unknown</name>
         </author>
         
         <link rel="alternate" type="text/html" href="https://vanguyen.dev/blog/ray/"/>
         <id>https://vanguyen.dev/blog/ray/</id>
         
-        <content type="html" xml:base="https://vanguyen.dev/blog/ray/">
-
-
-
-
-
-
-
-
-    
-
-
-
-    
-    
-    
-
-    
-        
-        
-        
-        
-        
-    
-
-&lt;figure class=&quot;extended-figure&quot;&gt;
-    &lt;img src=&quot;https:&amp;#x2F;&amp;#x2F;vanguyen.dev&amp;#x2F;processed_images&amp;#x2F;ray.b1f621420b101971.jpg&quot; class=&quot;&quot; alt=&quot;Pic&quot;&#x2F;&gt;
-    
-&lt;&#x2F;figure&gt;
-&lt;figcaption&gt;Moldy Ray&lt;&#x2F;figcaption&gt;
+        <content type="html" xml:base="https://vanguyen.dev/blog/ray/">&lt;figure class=&quot;extended-figure&quot;&gt;
+    &lt;img src=&quot;https://vanguyen.dev/processed_images/ray.b1f621420b101971.jpg&quot; class=&quot;&quot; alt=&quot;Pic&quot;/&gt;
+&lt;/figure&gt;
+&lt;figcaption&gt;Moldy Ray&lt;/figcaption&gt;
 &lt;div style=&quot;text-align: center;&quot;&gt;
   &quot;Moldy Ray stands tall,
 bathed in long-lost golden light,
 dormant days now wake.&quot;
-&lt;&#x2F;div&gt;
+&lt;/div&gt;
 </content>
         
     </entry>
@@ -67,49 +37,20 @@ dormant days now wake.&quot;
         <updated>2024-09-13T00:00:00+00:00</updated>
         
         <author>
-          <name>
-            
-              Unknown
-            
-          </name>
+          <name>Unknown</name>
         </author>
         
         <link rel="alternate" type="text/html" href="https://vanguyen.dev/blog/phedimus/"/>
         <id>https://vanguyen.dev/blog/phedimus/</id>
         
-        <content type="html" xml:base="https://vanguyen.dev/blog/phedimus/">
-
-
-
-
-
-
-
-
-    
-
-
-
-    
-    
-    
-
-    
-        
-        
-        
-        
-        
-    
-
-&lt;figure class=&quot;extended-figure&quot;&gt;
-    &lt;img src=&quot;https:&amp;#x2F;&amp;#x2F;vanguyen.dev&amp;#x2F;processed_images&amp;#x2F;new_plant.1393f75b7fdbdaa4.jpg&quot; class=&quot;&quot; alt=&quot;Pic&quot;&#x2F;&gt;
-    
-&lt;&#x2F;figure&gt;
-&lt;figcaption&gt;Pfedimus&lt;&#x2F;figcaption&gt;
+        <content type="html" xml:base="https://vanguyen.dev/blog/phedimus/">&lt;figure class=&quot;extended-figure&quot;&gt;
+    &lt;img src=&quot;https://vanguyen.dev/processed_images/new_plant.1393f75b7fdbdaa4.jpg&quot; class=&quot;&quot; alt=&quot;Pic&quot;/&gt;
+&lt;/figure&gt;
+&lt;figcaption&gt;Pfedimus&lt;/figcaption&gt;
 &lt;div style=&quot;text-align: center;&quot;&gt;
   &quot;Growing strong, reaching higher—Phedimus thrives in every light.&quot;
-&lt;&#x2F;div&gt;</content>
+&lt;/div&gt;
+</content>
         
     </entry>
 </feed>

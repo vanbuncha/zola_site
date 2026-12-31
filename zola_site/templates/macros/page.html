@@ -1,5 +1,5 @@
 <!-- page listing macros -->
-{% macro page_info(page) %}
+{% component papaya.page_info(page, @lang, @config) %}
     <div class="article-info">
         {% if page.date %}
         {% set reading_time = "◦ " ~ page.reading_time ~ " " ~ trans(key="minute", lang=lang) %}
@@ -22,9 +22,9 @@
             {% endif %}
         </div>
     </div>
-{% endmacro page_info %}
+{% endcomponent papaya.page_info %}
 
-{% macro page_listing(page) %}
+{% component papaya.page_listing(page, @lang, @config) %}
     <article class="post-list">
         <a href="{{ page.permalink }}">
             <header>
@@ -40,11 +40,11 @@
             {% endif %}
         </a>
  
-        {{ self::page_info(page=page) }}
+        {{<papaya.page_info page={page} />}}
     </article>
-{% endmacro page_listing %}
+{% endcomponent papaya.page_listing %}
 
-{% macro page_pagination(paginator) %}
+{% component papaya.page_pagination(paginator, @lang) %}
     <div class="pagination">
         <div class="left pagination-item {% if not paginator.previous %}disabled{% endif %}">
             {% if paginator.previous %}
@@ -57,10 +57,10 @@
             {% endif %}
         </div>
     </div>
-{% endmacro page_pagination %}
+{% endcomponent papaya.page_pagination %}
 
 <!-- project listing macros -->
-{% macro project_listing(page) %}
+{% component papaya.project_listing(page, @lang, @config) %}
 <article class="post-list">
 {#    {% if page.extra.featured_image %}
     <a href="{{ page.permalink }}"><img src="{{ page.permalink }}/{{ page.extra.featured_image }}" alt="{% if page.extra.featured_image_alt %}{{ page.extra.featured_image_alt }}{% else %}{{ page.title }}{% endif %}"/></a>
@@ -79,11 +79,11 @@
         </div>
         {% endif %}
     </a>
-    {{ self::project_info(page=page) }}
+    {{<papaya.project_info page={page} />}}
 </article>
-{% endmacro page_listing %}
+{% endcomponent papaya.project_listing %}
 
-{% macro project_info(page) %}
+{% component papaya.project_info(page, @lang, @config) %}
 <div class="article-info">
     {% if page.date %}
     {% set reading_time = "◦ " ~ page.reading_time ~ " " ~ trans(key="minute", lang=lang) %}
@@ -124,4 +124,4 @@
     </div>
     {% endif %}
 </div>
-{% endmacro project_info %}
+{% endcomponent papaya.project_info %}

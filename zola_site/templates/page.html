@@ -1,4 +1,3 @@
-{% import "macros/page.html" as page_macros %}
 {% extends "base.html" %}
 
 {% block title %}{{ page.title }} - {{ config.title }}{% endblock %}
@@ -8,7 +7,7 @@
     <meta property="og:locale" content="{{ config.extra.ogp.locale }}">
     {% endif %}
     <meta property="og:title" content="{{ page.title }}">
-    {% if page.components is containing("projects") or page.components is containing("blog") %}
+    {% if page.components is containing(pat="projects") or page.components is containing(pat="blog") %}
     <meta property="og:type" content="article">
     <meta property="article:author" content="{{ get_url(path='@/about/index.md') | safe }}">
     <meta property="article:published_time" content="{{ page.date }}">
@@ -62,17 +61,17 @@
             <h1>{{ page.title }}</h1>
             <h2 class="post-summary">{{ page.summary | striptags | safe }}</h2>
         </header>
-        {% if page.components is containing("projects") %}
-        {{ page_macros::project_info(page=page) }}
+        {% if page.components is containing(pat="projects") %}
+        {{<papaya.project_info page={page} />}}
         {% else %}
-        {{ page_macros::page_info(page=page) }}
+        {{<papaya.page_info page={page} />}}
         {% endif %}
     {% else %}
         {% set page_contents = page.content %}
         <header>
             <h1>{{ page.title }}</h1>
         </header>
-        {{ page_macros::page_info(page=page) }}
+        {{<papaya.page_info page={page} />}}
     {% endif %}
     {% block page_contents %}
     <div class="content">

@@ -1,4 +1,3 @@
-{% import "macros/page.html" as page_macros %}
 {% extends "index.html" %}
 
 {% block title %}{{ trans(key="category", lang=lang) }}: {{ term.name }} - {{ config.title }}{% endblock title %}
@@ -10,7 +9,7 @@
 </div>
 
 {% for page in term.pages %}
-{{ page_macros::page_listing(page=page) }}
+{{<papaya.page_listing page={page} />}}
 {% endfor %}
 
 {% endblock content %}

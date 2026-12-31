@@ -1,4 +1,3 @@
-{% import "macros/page.html" as page_macros %}
 {% extends "base.html" %}
 
 {% block title %}{{ trans(key="projects", lang=lang) }} - {{ config.title }}{% endblock title %}
@@ -13,8 +12,8 @@
     {% for category, tag in project_categories %}
         <h1>{{ category }}</h1>
         {% for page in section.pages %}
-            {% if page.taxonomies.categories is containing(tag) %}
-                {{ page_macros::project_listing(page=page) }}
+            {% if page.taxonomies.categories is containing(pat=tag) %}
+                {{<papaya.project_listing page={page} />}}
             {% endif %}
         {% endfor %}
     {% endfor %}
@@ -22,7 +21,7 @@
     <h1>{{ trans(key="other", lang=lang) }}</h1>
     {% for page in section.pages %}
         {% if page.taxonomies.categories | length == 0 %}
-            {{ page_macros::project_listing(page=page) }}
+            {{<papaya.project_listing page={page} />}}
         {% endif %}
     {% endfor %}
 

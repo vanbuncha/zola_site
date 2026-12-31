@@ -1,4 +1,4 @@
-{% macro social_links(social_config) %}
+{% component papaya.social_links(social_config, @lang, @config) %}
 <style>
   .icon-text {
     display: inline-flex;
@@ -69,5 +69,4 @@
   </a>
   {% endif %}
 </span>
-{% endmacro %}
-
+{% endcomponent papaya.social_links %}
